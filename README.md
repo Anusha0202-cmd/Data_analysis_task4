@@ -16,7 +16,7 @@ This submission is part of the Data Analyst Internship – Task 4: Dashboard Des
 
 ---
 
-📁 Dataset Description
+📁 Dataset Description 
 
 File: AMZN_1997-05-15_2025-02-21.csv
 
